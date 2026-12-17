@@ -1,1 +1,5 @@
-# Shekhar-Sharma
+#include<stdio.h>
+int main()
+{
+printf("hello world");
+}
